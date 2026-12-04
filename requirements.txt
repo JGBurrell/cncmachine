@@ -1,12 +1,6 @@
 streamlit
-plotly.graph_objects
+plotly
 numpy
 ezdxf
 svgpathtools
-svg2paths
-io
-math
-shapely.geometry
-Linestring
-LinearRing
-Polygon
+shapely
