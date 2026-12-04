@@ -1,0 +1,12 @@
+streamlit
+plotly.graph_objects
+numpy
+ezdxf
+svgpathtools
+svg2paths
+io
+math
+shapely.geometry
+Linestring
+LinearRing
+Polygon
